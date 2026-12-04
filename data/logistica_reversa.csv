@@ -1,0 +1,62 @@
+reversa_id,pedido_id,cliente,transportadora,tipo_ocorrencia,motivo,data_solicitacao,custo_operacional_reversa,destino_mercadoria,status_reversa
+REV-0001,PED-20260005,Atacadão Central,LogExpress Brasil,Devolução Total,Desistência do Cliente,2026-10-23 16:27,181.82,Reintegração ao Estoque,Concluído
+REV-0002,PED-20260009,Magazine Regional,CargoMaster,Cancelamento,Desistência do Cliente,2026-11-03 01:48,66.86,Cancelado antes da expedição,Concluído
+REV-0003,PED-20260030,Magazine Regional,TransRápido Sul,Cancelamento,Desistência do Cliente,2026-11-15 21:35,24.02,Cancelado antes da expedição,Concluído
+REV-0004,PED-20260042,Restaurante & Grill Sabor,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-11-05 00:07,488.74,Descarte / Perda Total,Em Triagem
+REV-0005,PED-20260047,Lojao das Utilidades,LogExpress Brasil,Cancelamento,Pedido Faturado Incorretamente,2026-10-20 04:33,94.11,Cancelado antes da expedição,Concluído
+REV-0006,PED-20260051,Lojao das Utilidades,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-11-15 21:13,274.12,Descarte / Perda Total,Concluído
+REV-0007,PED-20260058,Comercial Estrela,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-10-02 17:45,343.45,Descarte / Perda Total,Em Triagem
+REV-0008,PED-20260068,Restaurante & Grill Sabor,LogExpress Brasil,Devolução Total,Pedido Faturado Incorretamente,2026-10-05 00:35,327.86,Reintegração ao Estoque,Em Triagem
+REV-0009,PED-20260082,Empório Paulista,Frota Própria,Cancelamento,Desistência do Cliente,2026-11-14 22:03,159.75,Cancelado antes da expedição,Concluído
+REV-0010,PED-20260094,Supermercados Vale Verde,Frota Própria,Cancelamento,Pedido Faturado Incorretamente,2026-11-09 18:33,81.94,Cancelado antes da expedição,Concluído
+REV-0011,PED-20260112,Empório Paulista,TransRápido Sul,Cancelamento,Desistência do Cliente,2026-11-14 21:43,201.11,Cancelado antes da expedição,Concluído
+REV-0012,PED-20260120,Lojao das Utilidades,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-10-15 11:10,135.82,Descarte / Perda Total,Concluído
+REV-0013,PED-20260121,Distribuidora Horizonte,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-10-08 03:40,540.34,Descarte / Perda Total,Em Triagem
+REV-0014,PED-20260124,Lojao das Utilidades,Frota Própria,Devolução Total,Atraso Crítico na Entrega,2026-10-06 03:08,182.05,Reintegração ao Estoque,Concluído
+REV-0015,PED-20260126,Atacadão Central,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-10-05 16:31,77.95,Descarte / Perda Total,Concluído
+REV-0016,PED-20260131,Empório Paulista,LogExpress Brasil,Devolução Total,Avaria no Transporte,2026-11-10 11:36,80.96,Descarte / Perda Total,Concluído
+REV-0017,PED-20260144,Comercial Estrela,LogExpress Brasil,Cancelamento,Desistência do Cliente,2026-10-18 21:58,203.32,Cancelado antes da expedição,Concluído
+REV-0018,PED-20260159,Supermercados Vale Verde,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-11-27 05:37,253.46,Descarte / Perda Total,Concluído
+REV-0019,PED-20260162,Mercado Bom Preço,CargoMaster,Devolução Total,Divergência de Quantidade (Falta),2026-11-02 07:45,285.76,Ajuste de Inventário e Reenvio,Em Triagem
+REV-0020,PED-20260175,Atacadão Central,TransRápido Sul,Cancelamento,Pedido Faturado Incorretamente,2026-10-24 00:10,232.75,Cancelado antes da expedição,Concluído
+REV-0021,PED-20260178,Comercial Estrela,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-10-23 15:08,272.99,Descarte / Perda Total,Concluído
+REV-0022,PED-20260195,Empório Paulista,TransRápido Sul,Cancelamento,Desistência do Cliente,2026-11-26 18:10,245.5,Cancelado antes da expedição,Concluído
+REV-0023,PED-20260196,Distribuidora Horizonte,LogExpress Brasil,Cancelamento,Desistência do Cliente,2026-10-20 21:24,140.49,Cancelado antes da expedição,Concluído
+REV-0024,PED-20260197,Comercial Estrela,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-10-10 22:24,444.11,Descarte / Perda Total,Em Triagem
+REV-0025,PED-20260201,Mercado Bom Preço,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-10-16 20:19,258.05,Descarte / Perda Total,Em Triagem
+REV-0026,PED-20260202,Mercado Bom Preço,Frota Própria,Devolução Total,Divergência de Quantidade (Falta),2026-10-05 23:06,499.83,Ajuste de Inventário e Reenvio,Em Triagem
+REV-0027,PED-20260205,Rede FarmaVida,CargoMaster,Devolução Total,Avaria no Transporte,2026-10-19 07:16,149.02,Descarte / Perda Total,Concluído
+REV-0028,PED-20260214,Magazine Regional,Frota Própria,Devolução Total,Avaria no Transporte,2026-11-05 18:25,495.19,Descarte / Perda Total,Em Triagem
+REV-0029,PED-20260218,Lojao das Utilidades,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-10-30 22:56,264.14,Descarte / Perda Total,Concluído
+REV-0030,PED-20260234,Comercial Estrela,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-10-15 23:23,265.52,Descarte / Perda Total,Concluído
+REV-0031,PED-20260262,Lojao das Utilidades,Frota Própria,Cancelamento,Desistência do Cliente,2026-11-11 16:52,134.1,Cancelado antes da expedição,Concluído
+REV-0032,PED-20260269,Comercial Estrela,LogExpress Brasil,Devolução Total,Desistência do Cliente,2026-10-22 00:02,381.46,Reintegração ao Estoque,Concluído
+REV-0033,PED-20260275,Supermercados Vale Verde,TransRápido Sul,Cancelamento,Desistência do Cliente,2026-11-24 15:27,50.07,Cancelado antes da expedição,Concluído
+REV-0034,PED-20260280,Magazine Regional,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-10-30 02:18,327.62,Descarte / Perda Total,Em Triagem
+REV-0035,PED-20260282,Mercado Bom Preço,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-10-21 15:18,344.66,Descarte / Perda Total,Concluído
+REV-0036,PED-20260288,Comercial Estrela,Frota Própria,Devolução Total,Atraso Crítico na Entrega,2026-11-28 13:59,415.81,Reintegração ao Estoque,Concluído
+REV-0037,PED-20260289,Mercado Bom Preço,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-11-16 20:49,152.19,Descarte / Perda Total,Em Triagem
+REV-0038,PED-20260293,Atacadão Central,TransRápido Sul,Cancelamento,Pedido Faturado Incorretamente,2026-11-21 16:49,113.99,Cancelado antes da expedição,Concluído
+REV-0039,PED-20260300,Magazine Regional,CargoMaster,Devolução Total,Atraso Crítico na Entrega,2026-10-21 12:20,457.0,Reintegração ao Estoque,Em Triagem
+REV-0040,PED-20260303,Comercial Estrela,LogExpress Brasil,Cancelamento,Pedido Faturado Incorretamente,2026-10-08 19:38,215.88,Cancelado antes da expedição,Concluído
+REV-0041,PED-20260310,Magazine Regional,LogExpress Brasil,Devolução Total,Atraso Crítico na Entrega,2026-10-13 12:26,138.24,Reintegração ao Estoque,Concluído
+REV-0042,PED-20260313,Magazine Regional,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-11-18 22:20,360.44,Descarte / Perda Total,Concluído
+REV-0043,PED-20260318,Atacadão Central,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-11-11 15:38,521.06,Descarte / Perda Total,Em Triagem
+REV-0044,PED-20260341,Rede FarmaVida,LogExpress Brasil,Cancelamento,Pedido Faturado Incorretamente,2026-10-06 00:28,108.38,Cancelado antes da expedição,Concluído
+REV-0045,PED-20260347,Magazine Regional,LogExpress Brasil,Cancelamento,Desistência do Cliente,2026-10-22 23:56,21.73,Cancelado antes da expedição,Concluído
+REV-0046,PED-20260351,Restaurante & Grill Sabor,LogExpress Brasil,Cancelamento,Pedido Faturado Incorretamente,2026-11-08 19:25,196.16,Cancelado antes da expedição,Concluído
+REV-0047,PED-20260360,Distribuidora Horizonte,TransRápido Sul,Cancelamento,Pedido Faturado Incorretamente,2026-10-22 18:21,75.6,Cancelado antes da expedição,Concluído
+REV-0048,PED-20260364,Empório Paulista,Frota Própria,Devolução Total,Avaria no Transporte,2026-10-17 08:26,254.19,Descarte / Perda Total,Concluído
+REV-0049,PED-20260372,Supermercados Vale Verde,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-10-27 06:55,844.1,Descarte / Perda Total,Concluído
+REV-0050,PED-20260412,Atacadão Central,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-10-26 23:04,266.57,Descarte / Perda Total,Em Triagem
+REV-0051,PED-20260420,Magazine Regional,CargoMaster,Cancelamento,Pedido Faturado Incorretamente,2026-11-11 20:45,62.46,Cancelado antes da expedição,Concluído
+REV-0052,PED-20260422,Supermercados Vale Verde,LogExpress Brasil,Devolução Total,Desistência do Cliente,2026-10-08 02:38,608.96,Reintegração ao Estoque,Em Triagem
+REV-0053,PED-20260429,Supermercados Vale Verde,TransRápido Sul,Cancelamento,Pedido Faturado Incorretamente,2026-10-02 20:30,214.6,Cancelado antes da expedição,Concluído
+REV-0054,PED-20260435,Comercial Estrela,Frota Própria,Cancelamento,Pedido Faturado Incorretamente,2026-10-04 20:30,15.11,Cancelado antes da expedição,Concluído
+REV-0055,PED-20260462,Atacadão Central,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-11-19 16:26,522.92,Descarte / Perda Total,Em Triagem
+REV-0056,PED-20260468,Comercial Estrela,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-11-06 03:26,279.52,Descarte / Perda Total,Concluído
+REV-0057,PED-20260480,Supermercados Vale Verde,Frota Própria,Cancelamento,Pedido Faturado Incorretamente,2026-10-05 18:36,43.42,Cancelado antes da expedição,Concluído
+REV-0058,PED-20260492,Mercado Bom Preço,LogExpress Brasil,Cancelamento,Desistência do Cliente,2026-11-07 22:57,48.76,Cancelado antes da expedição,Concluído
+REV-0059,PED-20260494,Distribuidora Horizonte,Frota Própria,Cancelamento,Pedido Faturado Incorretamente,2026-10-05 17:10,111.0,Cancelado antes da expedição,Concluído
+REV-0060,PED-20260495,Distribuidora Horizonte,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-12-01 03:06,236.27,Descarte / Perda Total,Em Triagem
+REV-0061,PED-20260498,Atacadão Central,TransRápido Sul,Devolução Total,Avaria no Transporte,2026-11-16 22:36,429.4,Descarte / Perda Total,Concluído

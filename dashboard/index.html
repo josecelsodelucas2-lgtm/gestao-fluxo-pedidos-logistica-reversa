@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Control Tower | Fluxo Operacional & Logística Reversa</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="[https://cdn.jsdelivr.net/npm/chart.js](https://cdn.jsdelivr.net/npm/chart.js)"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="status-dot"></span>
+      <div>
+        <h1>LOGISTICS CONTROL TOWER</h1>
+        <p>Monitoramento Ponta a Ponta: Agendamento, SLA, OTIF & Logística Reversa</p>
+      </div>
+    </div>
+
+    <div class="actions">
+      <label class="btn btn-outline" for="csvUpload">Carregar CSVs</label>
+      <input type="file" id="csvUpload" accept=".csv" multiple hidden />
+      <button id="btnExportar" class="btn btn-primary">Exportar Relatório CSV</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="filters-bar">
+      <div class="filter-group">
+        <label for="filtroTransportadora">Transportadora</label>
+        <select id="filtroTransportadora">
+          <option value="TODAS">Todas as Transportadoras</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="filtroStatus">Status do Pedido</label>
+        <select id="filtroStatus">
+          <option value="TODOS">Todos os Status</option>
+          <option value="Entregue">Entregue</option>
+          <option value="Devolvido">Devolvido</option>
+          <option value="Cancelado">Cancelado</option>
+          <option value="Expedido">Expedido</option>
+          <option value="Em Separação">Em Separação</option>
+          <option value="Agendado">Agendado</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="filtroDia">Dia do Agendamento</label>
+        <select id="filtroDia">
+          <option value="TODOS">Todos os Dias</option>
+          <option value="Seg">Segunda-feira</option>
+          <option value="Ter">Terça-feira</option>
+          <option value="Qua">Quarta-feira</option>
+          <option value="Qui">Quinta-feira</option>
+          <option value="Sex">Sexta-feira (Gargalo)</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="buscaPedido">Buscar Pedido / Cliente</label>
+        <input type="text" id="buscaPedido" placeholder="Ex: PED-20260015 ou Vale Verde..." />
+      </div>
+    </section>
+
+    <section class="kpi-grid">
+      <article class="kpi-card">
+        <span class="kpi-label">TOTAL DE PEDIDOS</span>
+        <strong class="kpi-value" id="kpiTotalPedidos">0</strong>
+        <span class="kpi-sub" id="kpiValorTotal">R$ 0,00 movimentados</span>
+      </article>
+
+      <article class="kpi-card highlight-green">
+        <span class="kpi-label">INDICADOR OTIF (NO PRAZO)</span>
+        <strong class="kpi-value" id="kpiOtif">0.0%</strong>
+        <span class="kpi-sub" id="kpiOtifDetalhe">Meta operacional: 95.0%</span>
+      </article>
+
+      <article class="kpi-card">
+        <span class="kpi-label">LEAD TIME MÉDIO</span>
+        <strong class="kpi-value" id="kpiLeadTime">0.0h</strong>
+        <span class="kpi-sub">Do agendamento à entrega</span>
+      </article>
+
+      <article class="kpi-card highlight-red">
+        <span class="kpi-label">TAXA LOGÍSTICA REVERSA</span>
+        <strong class="kpi-value" id="kpiTaxaReversa">0.0%</strong>
+        <span class="kpi-sub" id="kpiCustoReversa">Custo: R$ 0,00</span>
+      </article>
+    </section>
+
+    <section class="insight-banner" id="insightBanner">
+      <div class="insight-badge">DIAGNÓSTICO DE MELHORIA CONTÍNUA</div>
+      <p id="insightTexto">Analisando gargalos operacionais...</p>
+    </section>
+
+    <section class="charts-grid">
+      <div class="chart-card">
+        <h3>Cumprimento de SLA por Dia de Agendamento</h3>
+        <canvas id="chartSlaDia"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h3>Desempenho por Transportadora (Entregues vs. Devolvidos)</h3>
+        <canvas id="chartTransportadora"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h3>Motivos de Logística Reversa & Cancelamentos</h3>
+        <canvas id="chartReversa"></canvas>
+      </div>
+    </section>
+
+    <section class="tables-section">
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="tabPedidos">Fluxo Operacional de Pedidos</button>
+        <button class="tab-btn" data-tab="tabReversa">Gestão de Logística Reversa</button>
+      </div>
+
+      <div id="tabPedidos" class="tab-content active">
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Pedido</th>
+                <th>Cliente</th>
+                <th>Transportadora</th>
+                <th>Agendamento</th>
+                <th>Prazo SLA</th>
+                <th>Lead Time</th>
+                <th>Status</th>
+                <th>SLA</th>
+              </tr>
+            </thead>
+            <tbody id="tbodyPedidos"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="tabReversa" class="tab-content">
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>ID Reversa</th>
+                <th>Pedido</th>
+                <th>Cliente</th>
+                <th>Transportadora</th>
+                <th>Tipo</th>
+                <th>Motivo</th>
+                <th>Destino Mercadoria</th>
+                <th>Custo Reversa</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="tbodyReversa"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
