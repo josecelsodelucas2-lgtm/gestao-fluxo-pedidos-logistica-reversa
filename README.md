@@ -2,7 +2,7 @@
 
 Sistema integrado de controle operacional ponta a ponta (do agendamento à entrega final), monitoramento de SLA/OTIF, gestão de logística reversa e diagnóstico de melhoria contínua.
 
-🔗 **Acesse o Dashboard Interativo:** [Abrir Painel Online](https://SEU-USUARIO.github.io/gestao-fluxo-pedidos-logistica-reversa/dashboard/)
+🔗 **Acesse o Dashboard Interativo:** [Abrir Painel Online](https://josecelsodelucas2-lgtm.github.io/gestao-fluxo-pedidos-logistica-reversa/dashboard/)
 
 ## Escopo Operacional Atendido
 - **Controle do Fluxo de Pedidos:** Acompanhamento desde o agendamento, separação e expedição até a entrega final, garantindo visibilidade de prazos e cumprimento de SLA.
